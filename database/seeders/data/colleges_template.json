@@ -1,0 +1,52 @@
+{
+  "colleges": [
+    {
+      "name": "College of Agriculture and Food Science",
+      "short_name": "CAFS"
+    },
+    {
+      "name": "College of Arts and Sciences",
+      "short_name": "CAS"
+    },
+    {
+      "name": "College of Development Communication",
+      "short_name": "CDC"
+    },
+    {
+      "name": "College of Economics and Management",
+      "short_name": "CEM"
+    },
+    {
+      "name": "College of Engineering and Agro-Industrial Technology",
+      "short_name": "CEAT"
+    },
+    {
+      "name": "College of Forestry and Natural Resources",
+      "short_name": "CFNR"
+    },
+    {
+      "name": "College of Human Ecology",
+      "short_name": "CHE"
+    },
+    {
+      "name": "College of Public Affairs and Development",
+      "short_name": "CPAF"
+    },
+    {
+      "name": "College of Veterinary Medicine",
+      "short_name": "CVM"
+    },
+    {
+      "name": "School of Environmental Science and Management",
+      "short_name": "SESAM"
+    },
+    {
+      "name": "Graduate School",
+      "short_name": "GS"
+    },
+    {
+      "name": "Interunit",
+      "short_name": "INTERUNIT"
+    }
+  ]
+}

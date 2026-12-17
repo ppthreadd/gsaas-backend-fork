@@ -1,0 +1,169 @@
+{
+  "faculty_units": [
+    {
+      "name": "Institute of Animal Science",
+      "short_name": "IAS",
+      "college_short_name": "CAFS"
+    },
+    {
+      "name": "Institute of Crop Science",
+      "short_name": "CSI",
+      "college_short_name": "CAFS"
+    },
+    {
+      "name": "Institute of Weed Science, Entomology and Plant Pathology",
+      "short_name": "IWEP",
+      "college_short_name": "CAFS"
+    },
+    {
+      "name": "Institute of Food Science and Technology",
+      "short_name": "IFST",
+      "college_short_name": "CAFS"
+    },
+    {
+      "name": "Agricultural Systems Institute",
+      "short_name": "ASI",
+      "college_short_name": "CAFS"
+    },
+    {
+      "name": "Department of Humanities",
+      "short_name": "DHUM",
+      "college_short_name": "CAS"
+    },
+    {
+      "name": "Department of Social Sciences",
+      "short_name": "DSS",
+      "college_short_name": "CAS"
+    },
+    {
+      "name": "Institute of Biological Sciences",
+      "short_name": "IBS",
+      "college_short_name": "CAS"
+    },
+    {
+      "name": "Institute of Chemistry",
+      "short_name": "ICHEM",
+      "college_short_name": "CAS"
+    },
+    {
+      "name": "Institute of Computer Science",
+      "short_name": "ICS",
+      "college_short_name": "CAS"
+    },
+    {
+      "name": "Institute of Mathematical Sciences",
+      "short_name": "IMS",
+      "college_short_name": "CAS"
+    },
+    {
+      "name": "Institute of Physics",
+      "short_name": "IOP",
+      "college_short_name": "CAS"
+    },
+    {
+      "name": "Institute of Statistics",
+      "short_name": "INSTAT",
+      "college_short_name": "CAS"
+    },
+    {
+      "name": "College of Development Communication",
+      "short_name": "CDC",
+      "college_short_name": "CDC"
+    },
+    {
+      "name": "Department of Chemical Engineering",
+      "short_name": "DCHE",
+      "college_short_name": "CEAT"
+    },
+    {
+      "name": "Department of Industrial Engineering",
+      "short_name": "DIE",
+      "college_short_name": "CEAT"
+    },
+    {
+      "name": "Institute of Agricultural and Biosystems Engineering",
+      "short_name": "IABE",
+      "college_short_name": "CEAT"
+    },
+    {
+      "name": "Department of Agribusiness Management and Entrepreneurship",
+      "short_name": "DAME",
+      "college_short_name": "CEM"
+    },
+    {
+      "name": "Department of Agricultural and Applied Economics",
+      "short_name": "DAAE",
+      "college_short_name": "CEM"
+    },
+    {
+      "name": "Department of Economics",
+      "short_name": "DE",
+      "college_short_name": "CEM"
+    },
+    {
+      "name": "Department of Forest Biological Sciences",
+      "short_name": "DFBS",
+      "college_short_name": "CFNR"
+    },
+    {
+      "name": "Department of Forest Products and Paper Science",
+      "short_name": "DFPPS",
+      "college_short_name": "CFNR"
+    },
+    {
+      "name": "Department of Social Forestry and Forest Governance",
+      "short_name": "DSFFG",
+      "college_short_name": "CFNR"
+    },
+    {
+      "name": "Institute of Renewable Natural Resources",
+      "short_name": "IRNR",
+      "college_short_name": "CFNR"
+    },
+    {
+      "name": "Department of Community and Environmental Resource Planning",
+      "short_name": "DCERP",
+      "college_short_name": "CHE"
+    },
+    {
+      "name": "Department of Human and Family Development Studies",
+      "short_name": "DHFDS",
+      "college_short_name": "CHE"
+    },
+    {
+      "name": "Department of Social Development Services ",
+      "short_name": "DSDS",
+      "college_short_name": "CHE"
+    },
+    {
+      "name": "Institute of Human Nutrition and Food",
+      "short_name": "IHNF",
+      "college_short_name": "CHE"
+    },
+    {
+      "name": "Institute for Governance and Rural Development",
+      "short_name": "IGRD",
+      "college_short_name": "CPAF"
+    },
+    {
+      "name": "College of Veterinary Medicine",
+      "short_name": "CVM",
+      "college_short_name": "CVM"
+    },
+    {
+      "name": "School of Environmental Science and Management",
+      "short_name": "SESAM",
+      "college_short_name": "SESAM"
+    },
+    {
+      "name": "Graduate School",
+      "short_name": "GS",
+      "college_short_name": "GS"
+    },
+    {
+      "name": "Interunit",
+      "short_name": "INTERUNIT",
+      "college_short_name": "INTERUNIT"
+    }
+  ]
+}

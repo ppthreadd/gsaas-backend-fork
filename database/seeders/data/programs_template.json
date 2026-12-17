@@ -1,0 +1,1424 @@
+{
+  "programs": [
+    {
+      "code": "DENP",
+      "label": "Graduate Diploma in Environmental Planning",
+      "level": "diploma",
+      "has_thesis_requirement": false,
+      "faculty_unit_short_name": "DCERP",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MAN",
+      "label": "Master in Animal Nutrition",
+      "level": "masters",
+      "has_thesis_requirement": false,
+      "faculty_unit_short_name": "IAS",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MCN",
+      "label": "Master in Clinical Nutrition",
+      "level": "masters",
+      "has_thesis_requirement": false,
+      "faculty_unit_short_name": "IHNF",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15",
+      "required_documents": [
+        "Updated PRC License"
+      ]
+    },
+    {
+      "code": "MFE",
+      "label": "Master in Food Engineering",
+      "level": "masters",
+      "has_thesis_requirement": false,
+      "faculty_unit_short_name": "INTERUNIT",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15",
+      "required_documents": [
+        "Letter of Application",
+        "Curriculum Vitae and Endorsement Letter (if employed)"
+      ]
+    },
+    {
+      "code": "MPARD",
+      "label": "Master in Public Affairs: Agrarian and Rurban Development Studies",
+      "level": "masters",
+      "has_thesis_requirement": false,
+      "faculty_unit_short_name": "IGRD",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MPEDM",
+      "label": "Master in Public Affairs: Education Management",
+      "level": "masters",
+      "has_thesis_requirement": false,
+      "faculty_unit_short_name": "IGRD",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MPSPP",
+      "label": "Master in Public Affairs: Strategic Planning and Public Policy",
+      "level": "masters",
+      "has_thesis_requirement": false,
+      "faculty_unit_short_name": "IGRD",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MSDS",
+      "label": "Master in Social Development and Sustainability",
+      "level": "masters",
+      "has_thesis_requirement": false,
+      "faculty_unit_short_name": "DSDS",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MVE",
+      "label": "Master in Veterinary Epidemiology",
+      "level": "masters",
+      "has_thesis_requirement": false,
+      "faculty_unit_short_name": "CVM",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MCA",
+      "label": "Master of Communication Arts",
+      "level": "masters",
+      "has_thesis_requirement": false,
+      "faculty_unit_short_name": "DHUM",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MAGA",
+      "label": "Master of Agriculture in Agronomy",
+      "level": "masters",
+      "has_thesis_requirement": false,
+      "faculty_unit_short_name": "CSI",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MAGH",
+      "label": "Master of Agriculture in Horticulture",
+      "level": "masters",
+      "has_thesis_requirement": false,
+      "faculty_unit_short_name": "CSI",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MAENPNT",
+      "label": "Master of Arts in Environmental Planning (Non-Thesis)",
+      "level": "masters",
+      "has_thesis_requirement": false,
+      "faculty_unit_short_name": "DCERP",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MDMG",
+      "label": "Master of Development Management and Governance",
+      "level": "masters",
+      "has_thesis_requirement": false,
+      "faculty_unit_short_name": "IGRD",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15",
+      "required_documents": [
+        "Personal Statement (Essay 1)",
+        "Research Interest (Essay 2)"
+      ]
+    },
+    {
+      "code": "MFFBS",
+      "label": "Master of Forestry in Forest Biological Sciences",
+      "level": "masters",
+      "has_thesis_requirement": false,
+      "faculty_unit_short_name": "DFBS",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MFFRM",
+      "label": "Master of Forestry in Forest Resource Management",
+      "level": "masters",
+      "has_thesis_requirement": false,
+      "faculty_unit_short_name": "IRNR",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MFSFI",
+      "label": "Master of Forestry in Silviculture and Forest Influences",
+      "level": "masters",
+      "has_thesis_requirement": false,
+      "faculty_unit_short_name": "IRNR",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MFSF",
+      "label": "Master of Forestry in Social Forestry",
+      "level": "masters",
+      "has_thesis_requirement": false,
+      "faculty_unit_short_name": "DSFFG",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MFWST",
+      "label": "Master of Forestry in Wood Science and Technology",
+      "level": "masters",
+      "has_thesis_requirement": false,
+      "faculty_unit_short_name": "DFPPS",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MIT",
+      "label": "Master of Information Technology",
+      "level": "masters",
+      "has_thesis_requirement": false,
+      "faculty_unit_short_name": "ICS",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MMAME",
+      "label": "Master of Management in Agribusiness Management and Entrepreneurship",
+      "level": "masters",
+      "has_thesis_requirement": false,
+      "faculty_unit_short_name": "DAME",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MMBM",
+      "label": "Master of Management in Business Management",
+      "level": "masters",
+      "has_thesis_requirement": false,
+      "faculty_unit_short_name": "DAME",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MMCM",
+      "label": "Master of Management in Cooperative Management",
+      "level": "masters",
+      "has_thesis_requirement": false,
+      "faculty_unit_short_name": "DAME",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MPSFN",
+      "label": "Master of Professional Studies in Food and Nutrition Planning",
+      "level": "masters",
+      "has_thesis_requirement": false,
+      "faculty_unit_short_name": "IHNF",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "PM-RES",
+      "label": "Professional Masters in Resilience Studies",
+      "level": "masters",
+      "has_thesis_requirement": false,
+      "faculty_unit_short_name": "INTERUNIT",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "PMTME",
+      "label": "Professional Masters in Tropical Marine Ecosystems Management",
+      "level": "masters",
+      "has_thesis_requirement": false,
+      "faculty_unit_short_name": "INTERUNIT",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MACA",
+      "label": "Master of Arts in Communication Arts",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "DHUM",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MAENP",
+      "label": "Master of Arts in Environmental Planning (With Thesis)",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "DCERP",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MASOC",
+      "label": "Master of Arts in Sociology",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "DSS",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MSACH",
+      "label": "Master of Science in Agricultural Chemistry",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "ICHEM",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MSAEC",
+      "label": "Master of Science in Agricultural Economics",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "DAAE",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MSAEAFBE",
+      "label": "Master of Science in Agricultural Engineering: Agricultural Food and Bioprocess Engineering",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IABE",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MSAEAMPE",
+      "label": "Master of Science in Agricultural Engineering: Agribiosystem Machinery and Power Engineering",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IABE",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MSAELWRE",
+      "label": "Master of Science in Agricultural Engineering: Land and Water Resources Engineering",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IABE",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MSAGM",
+      "label": "Master of Science in Agrometeorology",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IABE",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MSAGR",
+      "label": "Master of Science in Agronomy",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "CSI",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MSASC",
+      "label": "Master of Science in Animal Science",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IAS",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MSAPN",
+      "label": "Master of Science in Applied Nutrition",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IHNF",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15",
+      "required_documents": [
+        "Abstract of Research Interest"
+      ]
+    },
+    {
+      "code": "MSBCH",
+      "label": "Master of Science in Biochemistry",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "ICHEM",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MSAP",
+      "label": "Master of Science in Applied Physics",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IOP",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MSBOT",
+      "label": "Master of Science in Botany",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IBS",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MSCHE",
+      "label": "Master of Science in Chemical Engineering",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "DCHE",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MSCHM",
+      "label": "Master of Science in Chemistry",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "ICHEM",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MSCD",
+      "label": "Master of Science in Community Development",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IGRD",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MSCSC",
+      "label": "Master of Science in Computer Science",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "ICS",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MSDVC",
+      "label": "Master of Science in Development Communication",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "CDC",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MSDMG",
+      "label": "Master of Science in Development Management and Governance",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IGRD",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MSECN",
+      "label": "Master of Science in Economics",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "DE",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MSENT",
+      "label": "Master of Science in Entomology",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IWEP",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MSENS",
+      "label": "Master of Science in Environmental Science",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "SESAM",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15",
+      "required_documents": [
+        "Concept Note"
+      ]
+    },
+    {
+      "code": "MSEED",
+      "label": "Master of Science in Extension Education",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IGRD",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MSFRM",
+      "label": "Master of Science in Family Resource Management",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "DHFDS",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MSFSC",
+      "label": "Master of Science in Food Science",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IFST",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MSFBS",
+      "label": "Master of Science in Forestry: Forest Biological Sciences",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "DFBS",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MSFFR",
+      "label": "Master of Science in Forestry: Forest Resources Management",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IRNR",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MSSFI",
+      "label": "Master of Science in Forestry: Silviculture and Forest Influences",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IRNR",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MSSF",
+      "label": "Master of Science in Forestry: Social Forestry",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "DSFFG",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MSWST",
+      "label": "Master of Science in Forestry: Wood Science and Technology",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "DFPPS",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MSGEN",
+      "label": "Master of Science in Genetics",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IBS",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MSHRT",
+      "label": "Master of Science in Horticulture",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "CSI",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MSIE",
+      "label": "Master of Science in Industrial Engineering",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "DIE",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MSMTT",
+      "label": "Master of Science in Mathematics",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IMS",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MSMCB",
+      "label": "Master of Science in Microbiology",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IBS",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MSMBB",
+      "label": "Master of Science in Molecular Biology and Biotechnology",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IBS",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MSNRC",
+      "label": "Master of Science in Natural Resources Conservation",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "INTERUNIT",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MSPHY",
+      "label": "Master of Science in Physics",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IOP",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MSPBR",
+      "label": "Master of Science in Plant Breeding",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "CSI",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MSPGR",
+      "label": "Master of Science in Plant Genetics Resources Conservation and Management",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "CSI",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MSPPT",
+      "label": "Master of Science in Plant Pathology",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IWEP",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MSRS",
+      "label": "Master of Science in Rural Sociology",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "ASI",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MSSSC",
+      "label": "Master of Science in Soil Science",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "ASI",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MSSTT",
+      "label": "Master of Science in Statistics",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "INSTAT",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MSVET",
+      "label": "Master of Science in Veterinary Medicine",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "CVM",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MSWLD",
+      "label": "Master of Science in Wildlife Science",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IBS",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "MSZOO",
+      "label": "Master of Science in Zoology",
+      "level": "masters",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IBS",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "PDACH",
+      "label": "Doctor of Philosophy in Agricultural Chemistry",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "ICHEM",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "PDAEC",
+      "label": "Doctor of Philosophy in Agricultural Economics",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "DAAE",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "PDAEAFBE",
+      "label": "Doctor of Philosophy in Agricultural Engineering: Agricultural Food and Bioprocess Engineering",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IABE",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "PDAEAMPE",
+      "label": "Doctor of Philosophy in Agricultural Engineering: Agribiosystem Machinery and Power Engineering",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IABE",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "PDAELWRE",
+      "label": "Doctor of Philosophy in Agricultural Engineering: Land and Water Resources Engineering",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IABE",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "PDAGR",
+      "label": "Doctor of Philosophy in Agronomy",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "CSI",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "PDASC",
+      "label": "Doctor of Philosophy in Animal Science",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IAS",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "PDAMT",
+      "label": "Doctor of Philosophy in Applied Mathematics",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IMS",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15",
+      "required_documents": [
+        "Research Plan"
+      ]
+    },
+    {
+      "code": "PDBCH",
+      "label": "Doctor of Philosophy in Biochemistry",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IBS",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "PDBOT",
+      "label": "Doctor of Philosophy in Botany",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IBS",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "PDCD",
+      "label": "Doctor of Philosophy in Community Development",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IGRD",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15",
+      "required_documents": [
+        "Essay on Proposed Research"
+      ]
+    },
+    {
+      "code": "PDCSC",
+      "label": "Doctor of Philosophy in Computer Science",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "ICS",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "PDDVC",
+      "label": "Doctor of Philosophy in Development Communication",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "CDC",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "PDDVS",
+      "label": "Doctor of Philosophy in Development Studies",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IGRD",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15",
+      "required_documents": [
+        "Research Proposal"
+      ]
+    },
+    {
+      "code": "PDENT",
+      "label": "Doctor of Philosophy in Entomology",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IWEP",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "PDEDN",
+      "label": "Doctor of Philosophy in Environmental Diplomacy and Negotiations",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "SESAM",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "PDENS",
+      "label": "Doctor of Philosophy in Environmental Science",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "SESAM",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15",
+      "required_documents": [
+        "Concept Note"
+      ]
+    },
+    {
+      "code": "PDEED",
+      "label": "Doctor of Philosophy in Extension Education",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IGRD",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "PDFSC",
+      "label": "Doctor of Philosophy in Food Science",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IFST",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "PDFBS",
+      "label": "Doctor of Philosophy in Forestry: Forest Biological Sciences",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "DFBS",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "PDFRM",
+      "label": "Doctor of Philosophy in Forestry: Forest Resources Management",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IRNR",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "PDSFI",
+      "label": "Doctor of Philosophy in Forestry: Silviculture and Forest Influences",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IRNR",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "PDWST",
+      "label": "Doctor of Philosophy in Forestry: Wood Science and Technology",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "DFPPS",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "PDGEN",
+      "label": "Doctor of Philosophy in Genetics",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IBS",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "PDHRT",
+      "label": "Doctor of Philosophy in Horticulture",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "CSI",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "PDHNU",
+      "label": "Doctor of Philosophy in Human Nutrition",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IHNF",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "PDMCB",
+      "label": "Doctor of Philosophy in Microbiology",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IBS",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "PDMBB",
+      "label": "Doctor of Philosophy in Molecular Biology and Biotechnology",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IBS",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "PDPBR",
+      "label": "Doctor of Philosophy in Plant Breeding",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "CSI",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "PDPPT",
+      "label": "Doctor of Philosophy in Plant Pathology",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IWEP",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "PDSSC",
+      "label": "Doctor of Philosophy in Soil Science",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "ASI",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "PDSTT",
+      "label": "Doctor of Philosophy in Statistics",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "INSTAT",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "PDVM",
+      "label": "Doctor of Philosophy in Veterinary Medicine",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "CVM",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15"
+    },
+    {
+      "code": "PDRAM",
+      "label": "Doctor of Philosophy by Research in Agribusiness Management and Entrepreneurship",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "DAME",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15",
+      "required_documents": [
+        "Certification of at least 5 years of research experience (from agency head)",
+        "Reprints/copies of research publications",
+        "Capsule research proposal (max 5 pages)"
+      ]
+    },
+    {
+      "code": "PDRAA",
+      "label": "Doctor of Philosophy by Research in Agricultural and Applied Economics",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "DAAE",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15",
+      "required_documents": [
+        "Certification of at least 5 years of research experience (from agency head)",
+        "Reprints/copies of research publications",
+        "Capsule research proposal (max 5 pages)"
+      ]
+    },
+    {
+      "code": "PDRAC",
+      "label": "Doctor of Philosophy by Research in Agricultural Chemistry",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "ICHEM",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15",
+      "required_documents": [
+        "Certification of at least 5 years of research experience (from agency head)",
+        "Reprints/copies of research publications",
+        "Capsule research proposal (max 5 pages)"
+      ]
+    },
+    {
+      "code": "PDRAG",
+      "label": "Doctor of Philosophy by Research in Agronomy",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "CSI",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15",
+      "required_documents": [
+        "Certification of at least 5 years of research experience (from agency head)",
+        "Reprints/copies of research publications",
+        "Capsule research proposal (max 5 pages)"
+      ]
+    },
+    {
+      "code": "PDRAS",
+      "label": "Doctor of Philosophy by Research in Animal Science",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IAS",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15",
+      "required_documents": [
+        "Certification of at least 5 years of research experience (from agency head)",
+        "Reprints/copies of research publications",
+        "Capsule research proposal (max 5 pages)"
+      ]
+    },
+    {
+      "code": "PDRAP",
+      "label": "Doctor of Philosophy by Research in Applied Physics",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IOP",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15",
+      "required_documents": [
+        "Certification of at least 5 years of research experience (from agency head)",
+        "Reprints/copies of research publications",
+        "Capsule research proposal (max 5 pages)"
+      ]
+    },
+    {
+      "code": "PDRBC",
+      "label": "Doctor of Philosophy by Research in Biochemistry",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "ICHEM",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15",
+      "required_documents": [
+        "Certification of at least 5 years of research experience (from agency head)",
+        "Reprints/copies of research publications",
+        "Capsule research proposal (max 5 pages)"
+      ]
+    },
+    {
+      "code": "PDRBO",
+      "label": "Doctor of Philosophy by Research in Botany",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IBS",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15",
+      "required_documents": [
+        "Certification of at least 5 years of research experience (from agency head)",
+        "Reprints/copies of research publications",
+        "Capsule research proposal (max 5 pages)"
+      ]
+    },
+    {
+      "code": "PDRCE",
+      "label": "Doctor of Philosophy by Research in Chemical Engineering",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "DCHE",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15",
+      "required_documents": [
+        "Certification of at least 5 years of research experience (from agency head)",
+        "Reprints/copies of research publications",
+        "Capsule research proposal (max 5 pages)"
+      ]
+    },
+    {
+      "code": "PDRCS",
+      "label": "Doctor of Philosophy by Research in Computer Science",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "ICS",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15",
+      "required_documents": [
+        "Certification of at least 5 years of research experience (from agency head)",
+        "Reprints/copies of research publications",
+        "Capsule research proposal (max 5 pages)"
+      ]
+    },
+    {
+      "code": "PDRDA",
+      "label": "Doctor of Philosophy by Research in Data Analytics and Informatics",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "INTERUNIT",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15",
+      "required_documents": [
+        "Certification of at least 5 years of research experience (from agency head)",
+        "Reprints/copies of research publications",
+        "Capsule research proposal (max 5 pages)"
+      ]
+    },
+    {
+      "code": "PDRDC",
+      "label": "Doctor of Philosophy by Research in Development Communication",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "CDC",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15",
+      "required_documents": [
+        "Certification of at least 5 years of research experience (from agency head)",
+        "Reprints/copies of research publications",
+        "Capsule research proposal (max 5 pages)"
+      ]
+    },
+    {
+      "code": "PDRDS",
+      "label": "Doctor of Philosophy by Research in Development Studies",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IGRD",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15",
+      "required_documents": [
+        "Certification of at least 5 years of research experience (from agency head)",
+        "Reprints/copies of research publications",
+        "Capsule research proposal (max 5 pages)"
+      ]
+    },
+    {
+      "code": "PDREC",
+      "label": "Doctor of Philosophy by Research in Economics",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "DE",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15",
+      "required_documents": [
+        "Certification of at least 5 years of research experience (from agency head)",
+        "Reprints/copies of research publications",
+        "Capsule research proposal (max 5 pages)"
+      ]
+    },
+    {
+      "code": "PDREN",
+      "label": "Doctor of Philosophy by Research in Entomology",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IWEP",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15",
+      "required_documents": [
+        "Certification of at least 5 years of research experience (from agency head)",
+        "Reprints/copies of research publications",
+        "Capsule research proposal (max 5 pages)"
+      ]
+    },
+    {
+      "code": "PDRES",
+      "label": "Doctor of Philosophy by Research in Environmental Science",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "SESAM",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15",
+      "required_documents": [
+        "Certification of at least 5 years of research experience (from agency head)",
+        "Reprints/copies of research publications",
+        "Capsule research proposal (max 5 pages)",
+        "Concept Note"
+      ]
+    },
+    {
+      "code": "PDRFS",
+      "label": "Doctor of Philosophy by Research in Food Science",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IFST",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15",
+      "required_documents": [
+        "Certification of at least 5 years of research experience (from agency head)",
+        "Reprints/copies of research publications",
+        "Capsule research proposal (max 5 pages)"
+      ]
+    },
+    {
+      "code": "PDRFB",
+      "label": "Doctor of Philosophy by Research in Forestry: Forest Biological Sciences",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "DFBS",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15",
+      "required_documents": [
+        "Certification of at least 5 years of research experience (from agency head)",
+        "Reprints/copies of research publications",
+        "Capsule research proposal (max 5 pages)"
+      ]
+    },
+    {
+      "code": "PDRFM",
+      "label": "Doctor of Philosophy by Research in Forestry: Forest Resources Management",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IRNR",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15",
+      "required_documents": [
+        "Certification of at least 5 years of research experience (from agency head)",
+        "Reprints/copies of research publications",
+        "Capsule research proposal (max 5 pages)"
+      ]
+    },
+    {
+      "code": "PDRSI",
+      "label": "Doctor of Philosophy by Research in Forestry: Silviculture and Forest Influences",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IRNR",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15",
+      "required_documents": [
+        "Certification of at least 5 years of research experience (from agency head)",
+        "Reprints/copies of research publications",
+        "Capsule research proposal (max 5 pages)"
+      ]
+    },
+    {
+      "code": "PDRWT",
+      "label": "Doctor of Philosophy by Research in Forestry: Wood Science and Technology",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "DFPPS",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15",
+      "required_documents": [
+        "Certification of at least 5 years of research experience (from agency head)",
+        "Reprints/copies of research publications",
+        "Capsule research proposal (max 5 pages)"
+      ]
+    },
+    {
+      "code": "PDRHR",
+      "label": "Doctor of Philosophy by Research in Horticulture",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "CSI",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15",
+      "required_documents": [
+        "Certification of at least 5 years of research experience (from agency head)",
+        "Reprints/copies of research publications",
+        "Capsule research proposal (max 5 pages)"
+      ]
+    },
+    {
+      "code": "PDRHN",
+      "label": "Doctor of Philosophy by Research in Human Development",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "DHFDS",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15",
+      "required_documents": [
+        "Certification of at least 5 years of research experience (from agency head)",
+        "Reprints/copies of research publications",
+        "Capsule research proposal (max 5 pages)"
+      ]
+    },
+    {
+      "code": "PDRPB",
+      "label": "Doctor of Philosophy by Research in Plant Breeding",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "CSI",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15",
+      "required_documents": [
+        "Certification of at least 5 years of research experience (from agency head)",
+        "Reprints/copies of research publications",
+        "Capsule research proposal (max 5 pages)"
+      ]
+    },
+    {
+      "code": "PDRPP",
+      "label": "Doctor of Philosophy by Research in Plant Pathology",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IWEP",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15",
+      "required_documents": [
+        "Certification of at least 5 years of research experience (from agency head)",
+        "Reprints/copies of research publications",
+        "Capsule research proposal (max 5 pages)"
+      ]
+    },
+    {
+      "code": "PDRSS",
+      "label": "Doctor of Philosophy by Research in Soil Science",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "ASI",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15",
+      "required_documents": [
+        "Certification of at least 5 years of research experience (from agency head)",
+        "Reprints/copies of research publications",
+        "Capsule research proposal (max 5 pages)"
+      ]
+    },
+    {
+      "code": "PDRVM",
+      "label": "Doctor of Philosophy by Research in Veterinary Medicine",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "CVM",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15",
+      "required_documents": [
+        "Certification of at least 5 years of research experience (from agency head)",
+        "Reprints/copies of research publications",
+        "Capsule research proposal (max 5 pages)"
+      ]
+    },
+    {
+      "code": "PDRWS",
+      "label": "Doctor of Philosophy by Research in Wildlife Science",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IBS",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15",
+      "required_documents": [
+        "Certification of at least 5 years of research experience (from agency head)",
+        "Reprints/copies of research publications",
+        "Capsule research proposal (max 5 pages)"
+      ]
+    },
+    {
+      "code": "PDRZO",
+      "label": "Doctor of Philosophy by Research in Zoology",
+      "level": "doctorate",
+      "has_thesis_requirement": true,
+      "faculty_unit_short_name": "IBS",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15",
+      "required_documents": [
+        "Certification of at least 5 years of research experience (from agency head)",
+        "Reprints/copies of research publications",
+        "Capsule research proposal (max 5 pages)"
+      ]
+    },
+    {
+      "code": "ND",
+      "label": "Non-Degree",
+      "level": "non-degree",
+      "has_thesis_requirement": false,
+      "faculty_unit_short_name": "GS",
+      "application_deadline": "2026-10-15",
+      "referral_deadline": "2026-10-15",
+      "required_documents": [
+        "List of Subjects to take with Number of Units (Max 12)"
+      ]
+    }
+  ]
+}
